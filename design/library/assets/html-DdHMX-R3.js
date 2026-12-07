@@ -1,0 +1,1 @@
+const s=r=>Array.isArray(r)?r.map(s).join(""):r===!1||r===!0||r==null?"":String(r),e=(r,...t)=>r.reduce((o,c,n)=>o+c+(n<t.length?s(t[n]):""),""),i=(...r)=>r.filter(Boolean).join(" "),a=(r,t)=>t?` ${r}="${t}"`:"";export{a,i as c,e as h};

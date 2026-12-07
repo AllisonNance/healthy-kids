@@ -1,0 +1,7 @@
+import{c as i}from"./cta-block.template-B5dBp1kE.js";import{p as n,s as o}from"./design-site-DcKDpQyC.js";import"./html-DdHMX-R3.js";import"./common-text-properties.template-C1BOh1Cp.js";import"./media.template-XA-72bMa.js";import"./view-helpers-BKh3ZDYZ.js";const r={pretitle:"Get involved",blockTitle:"Help every child grow up healthy",blockDescription:"<p>Volunteer at a program near you, bring Healthy Schools to your classroom or give to support families in your community.</p>",primaryCtaLink:{url:n(),name:"Find ways to help"}};({...r,media:o("photos/family-smiles.jpg")});({...r,media:o("photos/family-smiles.jpg")});o("photos/family-smiles.jpg");const u={title:"Blocks/CTA",tags:["autodocs"],render:({content:s,settings:a})=>i(s,a),parameters:{docs:{description:{component:'Call to action with an optional 16:9 image or video beside the text (Figma "CTA Block"). Razor: `Views/Partials/blocklist/Components/CTABlock.cshtml`.'}}},args:{content:r,settings:{}}},e={},t={args:{settings:{textAlignSetting:"text-center"}}},y=["TextOnly","TextOnlyCentered"];e.parameters={...e.parameters,docs:{...e.parameters?.docs,source:{originalSource:"{}",...e.parameters?.docs?.source}}};t.parameters={...t.parameters,docs:{...t.parameters?.docs,source:{originalSource:`{
+  args: {
+    settings: {
+      textAlignSetting: 'text-center'
+    }
+  }
+}`,...t.parameters?.docs?.source}}};export{e as TextOnly,t as TextOnlyCentered,y as __namedExportsOrder,u as default};

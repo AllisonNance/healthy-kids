@@ -1,0 +1,4 @@
+{
+  "redirects": [{ "source": "/", "destination": "/design/", "permanent": false }],
+  "trailingSlash": true
+}

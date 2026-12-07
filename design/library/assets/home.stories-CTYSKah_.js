@@ -1,0 +1,3 @@
+import{c as r}from"./home.page-D70eokM_.js";import"./design-site-DcKDpQyC.js";import"./page-layout.template-DIC0oOeC.js";import"./html-DdHMX-R3.js";import"./site.data-dLQwmheP.js";import"./content-area-placeholder.template-CqnBN854.js";const c={title:"Pages/Home",parameters:{docs:{description:{component:"Home page: full-bleed hero followed by any blocks. Razor: `Views/Home.cshtml`."}}}},e={render:r.render},n=["Template"];e.parameters={...e.parameters,docs:{...e.parameters?.docs,source:{originalSource:`{
+  render: home.render
+}`,...e.parameters?.docs?.source}}};export{e as Template,n as __namedExportsOrder,c as default};
